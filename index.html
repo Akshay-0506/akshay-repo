@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pedal Stories | Bike Riding Vlogs</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Pedal Stories</a>
+      <nav class="nav-links">
+        <a href="#features">Vlogs</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div>
+          <span class="eyebrow">Bike Riding Vlogs</span>
+          <h1>Explore the world one pedal stroke at a time.</h
+          >
+          <p>Join our bike adventure channel for scenic rides, trail tips, gear reviews, and the best cycling stories from around the globe.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#features">Watch Latest Vlogs</a>
+            <a class="btn btn-secondary" href="#about">Meet the Rider</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Cyclist on scenic road" />
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section feature-grid">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Featured Vlogs</span>
+          <h2>Latest rides and route highlights</h2>
+          <p>Discover recent episodes with epic scenery, trail guides, and riding tips for every cyclist.</p>
+        </div>
+
+        <div class="grid cards">
+          <article class="card">
+            <div class="card-video" data-video="https://www.youtube.com/embed/3G0Oy5dLBv4">
+              <img src="https://images.unsplash.com/photo-1518655048521-f130df041f66?auto=format&fit=crop&w=800&q=80" alt="Mountain bike trail" />
+              <button class="play-button">▶</button>
+            </div>
+            <div class="card-body">
+              <h3>Mountain Trail Sunrise</h3>
+              <p>Hit a sunrise ride through rugged singletrack and learn how to pace your climb for energy and fun.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-video" data-video="https://www.youtube.com/embed/vJm2YdW4XKA">
+              <img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=800&q=80" alt="Road cycling coastal" />
+              <button class="play-button">▶</button>
+            </div>
+            <div class="card-body">
+              <h3>Coastal Road Escape</h3>
+              <p>Ride along the shoreline with tips for long-distance comfort and scenic route planning.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-video" data-video="https://www.youtube.com/embed/QpK5QfdV9nE">
+              <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80" alt="Urban bicycle commute" />
+              <button class="play-button">▶</button>
+            </div>
+            <div class="card-body">
+              <h3>City Commute Vibes</h3>
+              <p>Urban cycling made easy: safety hacks, bike lane routes, and commuter gear for daily rides.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about-inner">
+        <div>
+          <span class="eyebrow">About the Channel</span>
+          <h2>Riding stories, route insight, and bike culture</h2>
+          <p>Pedal Stories is a bike vlog dedicated to sharing ride adventures, gear reviews, and practical tips for every kind of rider. Whether you're into mountain trails, road cycling, or daily commuting, you'll find fresh ideas and inspiration for your next ride.</p>
+          <ul>
+            <li>Weekly vlog episodes</li>
+            <li>Route planning and reviews</li>
+            <li>Bike maintenance and setup tips</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>Next Ride</h3>
+          <p>Saturday sunrise loop through the Pine Ridge trails. Expect scenic climbs, gravel descents, and plenty of coffee stops.</p>
+          <a class="btn btn-primary" href="#contact">Join the Community</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <div>
+          <span class="eyebrow">Get in Touch</span>
+          <h2>Share your favorite ride or suggest a route</h2>
+          <p>Send a message and get updates when new vlogs drop. We love hearing from fellow riders.</p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Message
+            <textarea placeholder="Tell us about your ride"></textarea>
+          </label>
+          <button class="btn btn-secondary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Pedal Stories. Ride safe, ride often.</p>
+    </div>
+  </footer>
+
+  <div id="videoModal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button id="closeModal" class="modal-close">×</button>
+      <div class="video-frame">
+        <iframe id="videoFrame" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
